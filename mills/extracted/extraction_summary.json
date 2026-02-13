@@ -1,0 +1,21 @@
+{
+  "total_unique": 1190,
+  "gps_coverage": 839,
+  "gps_pct": 70.5,
+  "uml_coverage": 810,
+  "by_state": {
+    "Johor": 254,
+    "Kedah": 17,
+    "Kelantan": 27,
+    "Kuala Lumpur": 6,
+    "Melaka": 27,
+    "Negeri Sembilan": 43,
+    "Pahang": 169,
+    "Penang": 11,
+    "Perak": 131,
+    "Sabah": 277,
+    "Sarawak": 150,
+    "Selangor": 49,
+    "Terengganu": 29
+  }
+}
